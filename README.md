@@ -18,3 +18,4 @@ A lightweight, zero-bloat extension for ** **Chrome**, **Brave**, and **Edge any
 Add emojis to the start of your folder names in the Bookmark Manager (`Ctrl + Shift + O`)—like `🎬 Videos` or `🛠️ Tools`—to spot them instantly.
 
 *(Note: Works on regular websites, not internal `chrome://` pages or the Chrome Web Store.)*
+![Menu Preview](screenshot.png)
