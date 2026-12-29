@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Right-Click Bookmarks",
+  "version": "2.0",
+  "permissions": ["bookmarks", "contextMenus", "favicon"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": false
+    }
+  ]
+}
